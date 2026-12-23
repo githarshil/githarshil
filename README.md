@@ -2,7 +2,7 @@
 
 # Hi there, I'm Harshil 👋
 
-### Computer Science Engineer • MERN Stack Developer • 4x Hackathon Winnner
+### Computer Science Engineer • MERN Stack Developer • 5x Hackathon Winnner
 
 </div>
 
@@ -86,7 +86,6 @@
 ⭐ **Thanks for stopping by!**
 
 </div>
-## Connect
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=githarshil&theme=github-dark&mode=light" />
